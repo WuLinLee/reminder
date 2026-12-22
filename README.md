@@ -163,7 +163,7 @@ D:\WpSystem\...
 
 ****
 
-# 微软电脑管家超级好用快捷键 Ctrl shift a 
+### 微软电脑管家超级好用截图快捷键 <br/>`Ctrl shift a` 
 
 ****
 
@@ -190,8 +190,6 @@ Syncthing 手机下载文件夹 ⇄ 电脑 本地双向同步
 - Windows：SyncTrayzor
 - Android：Syncthing-Fork
 - 同步路径：手机 `/storage/emulated/0/Download` → 电脑 `D:\-01- phone downloads`
-
-
 
 ****
 
