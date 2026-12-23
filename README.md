@@ -1,3 +1,10 @@
+****
+
+# [reminder](https://github.com/WuLinLee/reminder)
+
+
+****
+
 ### 我的GitHub仓库 2026.12.23
 
 - [auto-download-assistant](https://github.com/WuLinLee/auto-download-assistant)
@@ -178,7 +185,6 @@ D:\WpSystem\...
 
 ****
 
-
 **steam → 设置 → 控制器 → 显示高级设置  <br/>开启 `按下导航键将steam置于前端`  `启动控制器的导航键组合键` <br/>安装`xbox扩展功能支持驱动`<br/>即可 双击西瓜键/home键 打开steam大屏幕模式** 
 
 ****
@@ -186,6 +192,7 @@ D:\WpSystem\...
 **电脑有线耳机不识别 下载这个驱动 Realtek High Definition Audio Driver**
 
 ****
+
 **Everything 1.5以上有黑色模式<br/>（工具 → 选项 → 界面 → 关闭后台运行）**
 
 ****
