@@ -1,36 +1,37 @@
-### 我的GitHub仓库 2026.11.10
+### 我的GitHub仓库 2026.12.23
 
-- [start-c](https://github.com/WuLinLee/start-c)
-- [my-website](https://github.com/WuLinLee/my-website)
-- [steam-extension-all-in-one](https://github.com/WuLinLee/steam-extension-all-in-one)
-- [Steam-balance-discount-calculation](https://github.com/WuLinLee/Steam-balance-discount-calculation)
 - [auto-download-assistant](https://github.com/WuLinLee/auto-download-assistant)
-- [Lemuroid](https://github.com/WuLinLee/Lemuroid)
-- [danmaku-anywhere](https://github.com/WuLinLee/danmaku-anywhere)
-- [my_uosc_danmaku](https://github.com/WuLinLee/my_uosc_danmaku)
-- [rom_cover](https://github.com/WuLinLee/rom_cover)
-- [stadia-dongle-esp-2](https://github.com/WuLinLee/stadia-dongle-esp-2)
-- [BatteryHealth](https://github.com/WuLinLee/BatteryHealth)
-- [MusicMeta](https://github.com/WuLinLee/MusicMeta)
 - [bat](https://github.com/WuLinLee/bat)
+- [BatteryHealth](https://github.com/WuLinLee/BatteryHealth)
 - [bilibili-comment-font](https://github.com/WuLinLee/bilibili-comment-font)
-- [manga](https://github.com/WuLinLee/manga)
+- [CamScanner-Watermark-Remover](https://github.com/WuLinLee/CamScanner-Watermark-Remover)
 - [Direct-link-scraper](https://github.com/WuLinLee/Direct-link-scraper)
+- [FontNameInspector](https://github.com/WuLinLee/FontNameInspector)
+- [manga](https://github.com/WuLinLee/manga)
+- [marktext](https://github.com/WuLinLee/marktext)
 - [mpv-lazy-custom-note](https://github.com/WuLinLee/mpv-lazy-custom-note)
+- [MusicMeta](https://github.com/WuLinLee/MusicMeta)
+- [my_uosc_danmaku](https://github.com/WuLinLee/my_uosc_danmaku)
+- [my-website](https://github.com/WuLinLee/my-website)
 - [reminder](https://github.com/WuLinLee/reminder)
+- [stadia-dongle-esp-2](https://github.com/WuLinLee/stadia-dongle-esp-2)
+- [start-c](https://github.com/WuLinLee/start-c)
+- [Steam-balance-discount-calculation](https://github.com/WuLinLee/Steam-balance-discount-calculation)
+- [steam-extension-all-in-one](https://github.com/WuLinLee/steam-extension-all-in-one)
 
 ****
 
 ### E:\ffmpeg-gs 目录结构 [WuLinLee/bat 我的bat](https://github.com/WuLinLee/bat)
 
 ```
- E:\ffmpeg-gs
+ E:\ffmpeg-gs\
  ├── ffmpeg.exe
  ├── fpcalc.exe
  ├── gsdll64.dll
  ├── gswin64c.exe
  ├── img2pdf-gui.exe（Python）
  ├── img2pdf.exe（Python）
+ ├── media_toolkit_5.2.0\
  └── TagLibSharp.dll
 ```
 
@@ -167,14 +168,24 @@ D:\WpSystem\...
 
 ****
 
-**电脑有线耳机不识别 下载这个驱动 Realtek High Definition Audio Driver**
+### Game Bar `win G/Xbox键`
+
+**在设置→紧凑模式打开**
+
+**以及更多设置→输入→使用控制器上的按钮打开 Game Bar**
+
+**`(会关闭双击西瓜键打开 Steam 大屏模式)`**
 
 ****
+
 
 **steam → 设置 → 控制器 → 显示高级设置  <br/>开启 `按下导航键将steam置于前端`  `启动控制器的导航键组合键` <br/>安装`xbox扩展功能支持驱动`<br/>即可 双击西瓜键/home键 打开steam大屏幕模式** 
 
 ****
 
+**电脑有线耳机不识别 下载这个驱动 Realtek High Definition Audio Driver**
+
+****
 **Everything 1.5以上有黑色模式<br/>（工具 → 选项 → 界面 → 关闭后台运行）**
 
 ****
