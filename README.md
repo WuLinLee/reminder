@@ -2,7 +2,6 @@
 
 # [reminder](https://github.com/WuLinLee/reminder)
 
-
 ****
 
 ### 我的GitHub仓库 2026.12.23
@@ -27,20 +26,6 @@
 - [steam-extension-all-in-one](https://github.com/WuLinLee/steam-extension-all-in-one)
 
 ****
-
-### E:\ffmpeg-gs 目录结构 [WuLinLee/bat 我的bat](https://github.com/WuLinLee/bat)
-
-```
- E:\ffmpeg-gs\
- ├── ffmpeg.exe
- ├── fpcalc.exe
- ├── gsdll64.dll
- ├── gswin64c.exe
- ├── img2pdf-gui.exe（Python）
- ├── img2pdf.exe（Python）
- ├── media_toolkit_5.2.0\
- └── TagLibSharp.dll
-```
 
 ### 游戏存档位置（drtli是我固定的名字） [mtkennerly/ludusavi: 我用的游戏存档备份](https://github.com/mtkennerly/ludusavi)
 
@@ -107,37 +92,33 @@ D:\WpSystem\...
 
 ### 其他辅助操作
 
-| 快捷键                                                                                            | 功能                                                                                                                         |
-|:------------------------------------------------------------------------------------------------- |:---------------------------------------------------------------------------------------------------------------------------- |
-| `Ctrl ↖ (点击)取消选中`   ` shift↖(点击)   ↖(点击) 选择范围`                                      | 取消选中   选择范围                                                                                                          |
-| `Win R Win V Enter`                                                                               | steam快速打开复制网站                                                                                                        |
-| `Win Alt B `（支持游戏内也需打开HDR开关） <br/>  Windows HDR Calibration ＋（英伟达控制面板设置） | 打开HDR（视频HDR查看：MPV - Shift+i - Video - Transfer)<br/>(`bt.1886 和 gamma` = SDR) (`pq 和 hlg` = HDR)                   |
-| `5`（自定义快捷键设置）                                                                           | 微型小飞机-OSD显示-OSD功能启动切换（汉化）                                                                                   |
-| `Win P`                                                                                           | 投影（切屏幕）                                                                                                               |
-| `Shift 1（!）`                                                                                    | MPV插帧(快速)                                                                                                                |
-| `Win + -`                                                                                         | 放大镜                                                                                                                       |
-| `Ctrl Shift Esc`                                                                                  | 资源管理器                                                                                                                   |
-| Ctrl+z Ctrl+x  j上移字幕 下移字幕 开弹幕(MPV自定义）<br/>导出字幕: 使用时按 ` 键打开控制台---→    | Shift+z  Shift+x   j缩小字幕 放大字幕 开弹幕(MPV自定义) <br/>---输入：script-message-to sub_export export-selected-subtitles |
+| 快捷键                                                                                            | 功能                                                                                                                             |
+|:------------------------------------------------------------------------------------------------- |:-------------------------------------------------------------------------------------------------------------------------------- |
+| `Ctrl ↖ (点击)取消选中`   ` shift↖(点击)   ↖(点击) 选择范围`                                      | 取消选中   选择范围                                                                                                              |
+| `Win Alt B `（支持游戏内也需打开HDR开关） <br/>  Windows HDR Calibration ＋（英伟达控制面板设置） | 打开HDR（视频HDR查看：MPV - Shift+i - Video - Transfer)<br/>(`bt.1886 和 gamma` = SDR) (`pq 和 hlg` = HDR)                       |
+| `5`（自定义快捷键设置）                                                                           | 微型小飞机-OSD显示-OSD功能启动切换（汉化）                                                                                       |
+| `Win P`                                                                                           | 投影（切屏幕）                                                                                                                   |
+| `Win + -`                                                                                         | 放大镜                                                                                                                           |
+| `Ctrl Shift Esc`                                                                                  | 资源管理器                                                                                                                       |
+| `Ctrl+z Ctrl+x  j`上移字幕 下移字幕 开弹幕(MPV自定义）<br/>导出字幕: 使用时按 ` 键打开控制台---→  | `Shift+z  Shift+x   j`缩小字幕 放大字幕 开弹幕(MPV自定义) <br/>---输入：`script-message-to sub_export export-selected-subtitles` |
 
 ****
 
 ### 日语快捷键
 
- **Shift + Caps Lock**：切到半角英数/英文
- **Ctrl + Caps Lock**：切回平假名
- **Alt + Caps Lock**：切到片假名          按x或l  打出小写 
+``Shift + Caps Lock``：切到半角英数/英文
+ ``Ctrl + Caps Lock``：切回平假名
+ ``Alt + Caps Lock``：切到片假名          按``x``或``l``打出小写 
 
 ****
 
 ### 系统设置
 
-**| 系统→多任务管理 不显示选项卡 标题栏窗口晃动 |**
+**| 系统→多任务管理 →不显示选项卡 和 标题栏窗口晃动 |**
 
-方便Alt Tab 以及 Win home
+方便`Alt Tab 以及 Win home`
 
-### 换电脑时 文档改名Documents  ludusavi先备份后恢复游戏存档  
-
-### E盘建  0PORTABLE 文件夹装便携版exe/直接加portable前缀也可以
+#### 换电脑时 文档改名Documents  ludusavi先备份后恢复游戏存档  
 
 ****
 
@@ -206,8 +187,13 @@ Syncthing 手机下载文件夹 ⇄ 电脑 本地双向同步
 ### 工具（github）
 
 - Windows：SyncTrayzor
-- Android：Syncthing-Fork
-- 同步路径：手机 `/storage/emulated/0/Download` → 电脑 `D:\-01- phone downloads`
+
+- Android：SyncUp
+
+- 同步路径：
+  手机 →`/storage/emulated/0/Download` 
+
+  电脑 →`D:\-01- Downloads`
 
 ****
 
@@ -242,9 +228,8 @@ Syncthing 手机下载文件夹 ⇄ 电脑 本地双向同步
 - [img2pdf](https://github.com/josch/img2pdf)
 - [pikepdf](https://github.com/pikepdf/pikepdf)
 - [TagLibSharp](https://github.com/mono/taglib-sharp)
-- https://github.com/sidtech-solutions/syncup
+- [syncup](https://github.com/sidtech-solutions/syncup)
 - 下面是非github网址
 - [Equalizer APO](https://sourceforge.net/projects/equalizerapo/)
-- [Typora](https://typora.io/)
 - [Everything](https://www.voidtools.com/)
 - [Steam](https://store.steampowered.com/)
